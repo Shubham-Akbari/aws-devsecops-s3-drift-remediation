@@ -4,7 +4,7 @@ A real-time DevSecOps guardrail on AWS. When someone disables or deletes **S3 Bl
 
 **Services:** AWS CloudTrail · Amazon EventBridge · AWS Lambda (Python) · Amazon SNS · IAM · CloudWatch Logs
 
-![Architecture](docs/images/00-architecture.png)
+![Architecture](00-architecture.png)
 
 ## How it works
 
@@ -47,11 +47,11 @@ Detailed steps and test procedure are in [`REPORT.md`](REPORT.md).
 
 | | |
 |---|---|
-| CloudTrail trail | ![CloudTrail](docs/images/01-cloudtrail-trail.png) |
-| SNS subscription (pending) | ![SNS pending](docs/images/02-sns-subscription-pending.png) |
-| SNS subscription (confirmed) | ![SNS confirmed](docs/images/03-sns-subscription-confirmed.png) |
-| Lambda function | ![Lambda](docs/images/04-lambda-function-created.png) |
-| EventBridge rule | ![EventBridge](docs/images/05-eventbridge-rule-created.png) |
+| CloudTrail trail | ![CloudTrail](01-cloudtrail-trail.png) |
+| SNS subscription (pending) | ![SNS pending](02-sns-subscription-pending.png) |
+| SNS subscription (confirmed) | ![SNS confirmed](03-sns-subscription-confirmed.png) |
+| Lambda function | ![Lambda](04-lambda-function-created.png) |
+| EventBridge rule | ![EventBridge](05-eventbridge-rule-created.png) |
 
 Account IDs and email addresses were blurred in the screenshots.
 
